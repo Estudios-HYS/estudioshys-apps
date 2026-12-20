@@ -1,0 +1,28 @@
+:root{color-scheme:light;--green:#123d2c;--paper:#f8f3e8;--lime:#c0e936;--muted:#3f594d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--green);font:1.04rem/1.6 system-ui,sans-serif}
+header,footer{border-block-end:1px solid #123d2c26}
+nav,main,footer{max-width:71rem;margin:auto;padding-inline:clamp(1.2rem,4vw,3rem)}
+nav,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1.2rem}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+.hero,.story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,5vw,4rem);align-items:center;padding-block:clamp(2rem,6vw,5rem)}
+h1,h2{line-height:1.05;letter-spacing:-.05em;margin:0 0 .45em}
+h1{font-size:clamp(3.2rem,9vw,7.2rem)}
+h2{font-size:clamp(1.8rem,4vw,3.2rem)}
+p{max-width:44ch}
+.intro{font-size:clamp(1.1rem,2vw,1.4rem)}
+.label{font-size:.875rem;font-weight:700;color:var(--muted)}
+.button{display:inline-block;background:var(--lime);font-weight:750;border-radius:2rem;padding:.7rem 1.4rem;text-decoration:none}
+img{display:block;width:100%;border-radius:1.6rem}
+.hero img{height:clamp(19rem,50vw,32rem);object-fit:cover;object-position:center 25%}
+.story{border-top:1px solid #123d2c26}
+.route img{width:min(100%,21rem);justify-self:center}
+footer{border-block-start:1px solid #123d2c26;border-block-end:0}
+@media(max-width:46rem){.hero,.story{grid-template-columns:1fr}.story:not(.route) img{order:1}.hero img{height:clamp(18rem,75vw,24rem)}}
+.faq{padding-block:clamp(2rem,6vw,5rem);border-top:1px solid #123d2c26}
+.faq details{max-width:48rem;border-bottom:1px solid #123d2c26}
+.faq summary{padding-block:1rem;font-weight:700;cursor:pointer}
+.faq p{margin:0 0 1rem;max-width:62ch}
+footer{flex-wrap:wrap}
+.legal{max-width:58rem;padding-block:3rem}.legal h1{font-size:clamp(2.4rem,6vw,4rem)}.legal h2{font-size:clamp(1.3rem,3vw,1.8rem);margin-top:2rem;letter-spacing:-.02em}.legal p{max-width:75ch}.legal section{border-top:1px solid #123d2c26;margin-top:3rem;padding-top:3rem}
